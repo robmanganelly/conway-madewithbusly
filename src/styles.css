@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", "Segoe UI", ui-sans-serif, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-background: #0a0a0b;
+  --color-foreground: #f4f4f5;
+  --color-muted: #a1a1aa;
+  --color-elevated: #141416;
+  --color-border: #2c2c31;
+  --color-accent: #e7e7ea;
+  --color-accent-foreground: #0a0a0b;
+  --color-cell: #e6e7eb;
+
+  --shadow-dock: 0 16px 40px rgb(0 0 0 / 0.45);
+
+  --radius-lg: 8px;
+  --radius-3xl: 24px;
+}
+
+:root {
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: dark;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+}
+
+.lattice-range {
+  appearance: none;
+  height: 44px;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.lattice-range:focus {
+  outline: none;
+}
+
+.lattice-range::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-foreground) 22%, transparent);
+}
+
+.lattice-range::-webkit-slider-thumb {
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  margin-top: -10px;
+  border-radius: 999px;
+  border: 2px solid var(--color-background);
+  background: var(--color-foreground);
+}
+
+.lattice-range:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--color-foreground);
+  outline-offset: 3px;
+}
+
+.lattice-range::-moz-range-track {
+  height: 2px;
+  border: none;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-foreground) 22%, transparent);
+}
+
+.lattice-range::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border: 2px solid var(--color-background);
+  border-radius: 999px;
+  background: var(--color-foreground);
+}
+
+.lattice-menu {
+  transform-origin: bottom center;
+  animation: lattice-menu-in var(--motion-fast) var(--ease-smooth-out);
+}
+
+@keyframes lattice-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lattice-menu {
+    animation: none;
+  }
+}

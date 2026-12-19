@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lattice",
+      "hasCanvas": true,
+      "bodyTextLen": 251,
+      "bodyTextHash": "15cb86bd0c17e0feb267833d2f9a48db0c54a745d59a31de118f99ee8a96d5ca",
+      "bodyTextPrefix": "Lattice Conway's Game of Life Each window is a portal onto one i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lattice",
+      "hasCanvas": true,
+      "bodyTextLen": 251,
+      "bodyTextHash": "15cb86bd0c17e0feb267833d2f9a48db0c54a745d59a31de118f99ee8a96d5ca",
+      "bodyTextPrefix": "Lattice Conway's Game of Life Each window is a portal onto one i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
